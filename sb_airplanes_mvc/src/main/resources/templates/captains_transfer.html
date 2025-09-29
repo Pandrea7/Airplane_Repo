@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<p>Átszállással visszatérő kapitányok</p>
+	
+	<table>
+		<tr>
+			<th>Kapitány</th>
+			<th>Útvonal</th>	
+		</tr>
+			
+		<tr th:each="captainDto : ${captainDtoList}">
+			<td th:text="${captainDto.getName()}">
+			<td th:text="${captainDto.getRoute()}">
+					
+		</tr>	
+	</table>	
+
+</body>
+</html>

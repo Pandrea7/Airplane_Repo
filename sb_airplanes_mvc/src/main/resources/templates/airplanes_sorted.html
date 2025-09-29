@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	
+	<p>Repülőjáratok</p>
+
+	<table>
+		<tr>
+			<th>Induló város</th>
+			<th>Induló dátum</th>
+			<th>Érkező város</th>
+			<th>Érkező dátum</th>
+			<th>Járatszám</th>
+			<th>Kapitány</th>
+		</tr>
+		
+		<tr th:each="airplaneDto : ${airPlaneDtoList}">
+			<td th:text="${airplaneDto.getDepCity()}">
+			<td th:text="${airplaneDto.getDepDate()}">
+			<td th:text="${airplaneDto.getArrCity()}">
+			<td th:text="${airplaneDto.getArrDate()}">
+			<td th:text="${airplaneDto.getFlightNumber()}">
+			<td th:text="${airplaneDto.getCaptain()}">	
+		</tr>	
+	</table>
+
+</body>
+</html>

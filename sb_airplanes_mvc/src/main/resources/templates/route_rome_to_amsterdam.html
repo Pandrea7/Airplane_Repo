@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<p>Útvonal Rómából Amszterdamba</p>
+	
+	<table>
+		<tr>
+			<th>Induló város</th>
+			<th>Induló dátum</th>
+			<th>Érkező város</th>
+			<th>Érkező dátum</th>
+			<th>Várakozási idő (perc)</th>
+				
+		</tr>
+			
+		<tr th:each="flightDto : ${flighDtoList}">
+			<td th:text="${flightDto.getDepCity()}">
+			<td th:text="${flightDto.getDepDate()}">
+			<td th:text="${flightDto.getArrCity()}">
+			<td th:text="${flightDto.getArrDate()}">
+			<td th:text="${flightDto.getWaitingMinutes()}">
+					
+		</tr>	
+	</table>	
+
+
+</body>
+</html>
